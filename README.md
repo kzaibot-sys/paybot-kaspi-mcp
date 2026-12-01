@@ -1,5 +1,7 @@
 # PayBot Kaspi MCP server
 
+[![PayBot Kaspi MCP connector](https://glama.ai/mcp/connectors/io.github.kzaibot-sys/paybot-kaspi-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.kzaibot-sys/paybot-kaspi-mcp)
+
 <!-- mcp-name: io.github.kzaibot-sys/paybot-kaspi-mcp -->
 
 Accept **Kaspi Pay** payments in Kazakhstan from an AI agent. The [PayBot](https://paybot.kz) MCP server lets Claude,
