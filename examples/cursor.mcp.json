@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "paybot": {
+      "url": "https://paybot.kz/mcp",
+      "headers": { "Authorization": "Bearer ${env:PAYBOT_API_KEY}" }
+    }
+  }
+}

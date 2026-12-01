@@ -1,0 +1,29 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.kzaibot-sys/paybot-kaspi-mcp",
+  "title": "PayBot: Kaspi Pay payments",
+  "description": "Accept Kaspi Pay payments in Kazakhstan: payment links, invoices, products, courses, sites.",
+  "version": "1.0.0",
+  "websiteUrl": "https://paybot.kz/docs/mcp",
+  "repository": {
+    "url": "https://github.com/kzaibot-sys/paybot-kaspi-mcp",
+    "source": "github"
+  },
+  "icons": [
+    { "src": "https://paybot.kz/apple-touch-icon.png", "mimeType": "image/png", "sizes": ["180x180"] }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://paybot.kz/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <PayBot API key> from paybot.kz/app/api-keys. Web connectors can use OAuth 2.1 instead.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

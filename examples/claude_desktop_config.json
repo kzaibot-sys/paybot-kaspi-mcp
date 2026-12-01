@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "paybot": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://paybot.kz/mcp", "--header", "Authorization:Bearer ${PAYBOT_API_KEY}"],
+      "env": { "PAYBOT_API_KEY": "pb_test_..." }
+    }
+  }
+}
