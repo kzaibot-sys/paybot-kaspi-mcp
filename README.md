@@ -12,6 +12,8 @@ or anything that moves money.
 - **Auth:** `Authorization: Bearer <PayBot API key>`, or OAuth 2.1 (Dynamic Client Registration + PKCE S256) for web connectors
 - **Docs:** [paybot.kz/docs/mcp](https://paybot.kz/docs/mcp) · [tool catalogue](https://paybot.kz/docs/reference/mcp-tools) · [OAuth](https://paybot.kz/docs/oauth-mcp) · [llms.txt](https://paybot.kz/llms.txt)
 
+![PayBot MCP: connection settings](screenshots/mcp-connect.png)
+
 This repository holds the public description and client configs. The server is hosted by PayBot; there is nothing to install.
 
 ## Quick start
